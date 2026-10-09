@@ -1,6 +1,7 @@
 class Solution {
 public:
     int minInsertions(string s) {
+            //DS
         int sol = 0, x = 0;
         int n = s.length();
         for (int i = 0; i < n; ++i) {
